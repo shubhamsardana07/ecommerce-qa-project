@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.class
+reports/screenshots/*.png
+!reports/screenshots/.gitkeep
+!reports/screenshots/BUG-*.png

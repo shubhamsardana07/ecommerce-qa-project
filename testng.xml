@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="E-Commerce QA Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.ecommerce.utils.TestListener"/>
+    </listeners>
+
+    <test name="UI Tests (Selenium)">
+        <packages>
+            <package name="com.qa.ecommerce.tests.ui"/>
+        </packages>
+    </test>
+
+    <test name="API Tests (REST Assured)">
+        <packages>
+            <package name="com.qa.ecommerce.tests.api"/>
+        </packages>
+    </test>
+
+    <test name="Database Validation Tests (JDBC)">
+        <packages>
+            <package name="com.qa.ecommerce.tests.db"/>
+        </packages>
+    </test>
+</suite>
